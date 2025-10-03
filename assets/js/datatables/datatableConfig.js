@@ -56,7 +56,7 @@ export async function loadData() {
             }
         },
         language: {
-            url: '/assets/plugins/DataTables/es-ES.json'
+            url: 'assets/plugins/DataTables/es-ES.json'
         },
         pageLength: 30,
         order: [[1, 'asc']],
